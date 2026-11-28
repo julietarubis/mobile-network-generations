@@ -4,10 +4,6 @@
 
 ![Mobile Network Generations and Architecture — learning cover](mobile_network_generations_1g_to_6g.png)
 
-> **How to use this repository:** Start at Chapter 1, follow the diagrams, learn each component's role, and complete the exercises. All diagrams are **normal PNG images** linked using relative paths: no Mermaid renderer, browser plugin, or external diagram service is required. Keep the cover PNG and `assets/diagrams` directory alongside this `README.md`.
->
-> **Status note (November 2026):** 1G–5G are historic or deployed generations. **6G is still being researched and standardised**. Future capabilities described in this guide are not claims of a final 6G architecture. Some examples deliberately simplify real operator networks.
-
 ## Contents
 
 1. [Foundations: how a mobile network works](#chapter-1--mobile-network-foundations)
